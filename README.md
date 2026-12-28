@@ -6,4 +6,4 @@ The installer for the Sozira App, which puts Sozira effects and Shelf Studio int
 - Download: https://sozira.com/download
 - Help: support@sozira.com
 
-This repository only holds the installer. Each release lists the file's SHA-256 so you can check what you downloaded.
+This repository only holds the installer.
